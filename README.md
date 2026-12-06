@@ -18,6 +18,11 @@ I just made this list to arrange different gamedev resources. I just get tired o
 | ❌     | No news or/and repo changes in six months |
 | 〰️    | Not applicable                            | 
 
+# Contributing
+
+Self-promotion is welcome if you disclose it. Tools must have been public for at least 6 months,
+offer something the list doesn't already cover, and be submitted by a person, not a bulk campaign.
+
 # [Tools](#Tools)
 - [AI](#AI)
 - [Animations](#Animations)
